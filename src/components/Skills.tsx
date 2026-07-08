@@ -1,5 +1,3 @@
-import React from 'react'
-
 const Skills = () => {
   const skills = {
     'Video Editing': ['Adobe Premiere Pro', 'Final Cut Pro', 'DaVinci Resolve', 'Color Grading', 'Motion Graphics'],
